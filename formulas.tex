@@ -1,0 +1,28 @@
+\documentclass[12pt, a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T2A]{fontenc}
+\usepackage[russian, shorthands=off]{babel}
+\usepackage{amsmath}
+\usepackage{amssymb}
+
+\begin{document}
+
+\[
+x(t) = A \sin(2\pi f t + \varphi)
+\]
+
+\[
+P_N(t) = \sum_{k=1}^{N} A_k \sin(2\pi f_k t + \varphi_k)
+\]
+
+$$\forall \varepsilon > 0\quad \exists P_N(t): \sup_{t\in\mathbb{R}} |x(t) - P_N(t)| < \varepsilon$$
+
+$$m_k = 2595 \cdot \log_{10}(1 + f_k/700)$$
+
+$$E_T \approx \frac{T}{2}\sum_{k=1}^{N}A^2_k$$
+
+$$L = 10\log_{10}\left(\frac{E}{E_{\textrm{max}}}\right)$$
+
+$$X[k] = \sum_{n=0}^{N-1}x[n]\cdot e^{-i\frac{2\pi}{N}kn}$$
+
+\end{document}
