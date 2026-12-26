@@ -1,3 +1,2 @@
 *.tex linguist-detectable
 *.tex linguist-documentation=false
-*.tex linguist-language=TeX
