@@ -1,2 +1,6 @@
 *.py linguist-vendored=false
 *.py linguist-detectable=true
+
+*.tex linguist-vendored=false
+*.tex linguist-detectable=true
+*.tex linguist-language=TeX
